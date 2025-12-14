@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Ultra&display=swap');
+.wrapper{
+    width: 1440px;
+    margin: 0 auto;
+}
+h1,h2,h3,h4,h5,h6{
+    font-family: Ultra;
+}
+p,input,button,ul,li{
+    font-family: DM Sans;
+}
+span{
+    font-family: Oswald;
+}
+header{
+    height: 89px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+header ul{
+    display: flex;
+    gap: 100px;
+    list-style: none;
+}
+header button{
+    width: 138px;
+    height: 48px;
+    background-color: black;
+    color: white;
+   border-radius: 10px;
+}
+.banner{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.banner img{
+    height: 400px;
+    width: 900px;
+  margin-top: 550px;
+  margin-right: 300px;
+}
+.text{
+    display: flex;
+}
+#tochki{
+    width: 76px;
+    height: 16px;
+}
+.tochki{
+    margin-bottom: 100px;
+}
+
+
+/*-------------*/
+
+
+footer{
+    height: 500px;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+footer ul {
+    list-style: none;
+}
+footer img{
+    background-color: #F5AE5C;
+    border-radius: 50%;
+    width: 18px;
+    height: 18px;
+    padding: 10px;
+}
+footer p{
+    font-size: 16px;
+    font-weight: 400;
+}
+footer h1{
+    font-size: 40px;
+    font-weight: 700;
+}
